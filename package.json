@@ -1,0 +1,66 @@
+{
+  "name": "@kuratchi/kyzen",
+  "version": "0.0.2",
+  "description": "Config-driven auth for Koze and Workers apps: credentials, OAuth, RBAC, rate limiting, Turnstile",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./adapter": {
+      "types": "./dist/adapter.d.ts",
+      "import": "./dist/adapter.js"
+    },
+    "./koze": {
+      "types": "./dist/koze.d.ts",
+      "import": "./dist/koze.js"
+    },
+    "./middleware": {
+      "types": "./dist/middleware.d.ts",
+      "import": "./dist/middleware.js"
+    },
+    "./next": {
+      "types": "./dist/next.d.ts",
+      "import": "./dist/next.js"
+    },
+    "./sveltekit": {
+      "types": "./dist/sveltekit.d.ts",
+      "import": "./dist/sveltekit.js"
+    },
+    "./nuxt": {
+      "types": "./dist/nuxt.d.ts",
+      "import": "./dist/nuxt.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc -p tsconfig.build.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@kuratchi/kunii": "^0.0.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260223.0",
+    "@types/node": "^24.4.0",
+    "@kuratchi/koze": "^0.0.2",
+    "@kuratchi/kunii": "^0.0.2",
+    "typescript": "^5.8.0",
+    "vitest": "^4.1.0"
+  }
+}
