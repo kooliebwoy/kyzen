@@ -4,6 +4,14 @@
   "description": "Config-driven auth for Koze and Workers apps: credentials, OAuth, RBAC, rate limiting, Turnstile",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kooliebwoy/kyzen.git"
+  },
+  "homepage": "https://github.com/kooliebwoy/kyzen#readme",
+  "bugs": {
+    "url": "https://github.com/kooliebwoy/kyzen/issues"
+  },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
