@@ -976,6 +976,8 @@ export async function getCurrentUser(): Promise<Record<string, any> | null> {
     if (!result?.user) return null;
 
     const user = result.user as Record<string, any>;
+    if (!user.doName) user.doName = parsed.doName;
+    if (!user.orgId) user.orgId = parsed.doName;
     // Enrich with org metadata from admin DB so UI can render org-aware labels.
     try {
       const db = _getDb();

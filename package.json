@@ -1,6 +1,6 @@
 {
   "name": "@kuratchi/kyzen",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Config-driven auth for Koze and Workers apps: credentials, OAuth, RBAC, rate limiting, Turnstile",
   "license": "MIT",
   "type": "module",

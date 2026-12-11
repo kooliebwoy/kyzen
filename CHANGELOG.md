@@ -1,6 +1,10 @@
 # Kyzen
 
-## Unreleased
+## 0.0.3
+
+- Populate missing organization routing fields on the current user from the authenticated tenant session.
+
+## Earlier package transition
 
 ### Patch Changes
 
